@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework> <!-- This will likely cause issues on Linux but is typical for WPF -->
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF> <!-- This enables WPF specific build tasks -->
+    <RootNamespace>WpfFileExplorer</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="ViewModelBase.cs" />
+    <Compile Include="DirectoryItemViewModel.cs" />
+    <Compile Include="FileSystemItemViewModel.cs" />
+    <Compile Include="RelayCommand.cs" />
+    <Compile Include="MainViewModel.cs" />
+    <Compile Include="FileSystemService.cs" />
+    <Compile Include="ViewModelTests.cs" />
+  </ItemGroup>
+
+</Project>
