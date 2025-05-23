@@ -1,0 +1,7 @@
+- **ExplorerPathManager**: A WPF application for managing Windows Explorer paths.
+- **MelodyServerConsoleApp**: A console application that seems to deal with XML files (quotes, moonlight, badlight).
+- **QuoteWindowsApplication**: A WPF application that also seems to deal with quotes and XML, possibly related to the MelodyServerConsoleApp.
+- **SchedulerConsoleApp**: A console application for scheduling tasks.
+- **SmallNotesApplication**: A WPF application for taking small notes.
+- **SpaStaticFilesAspNetDemo**: An ASP.NET Core application serving SPA static files.
+- **WpfApplicationWithDemos**: A WPF application showcasing various WPF demos.
