@@ -1,0 +1,24 @@
+.progress-bar-container {
+  /* Adjust container to center the fixed-size rectangle */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  /* Remove fixed dimensions from container if rectangle has its own */
+}
+
+.progress-bar {
+  width: 200px; /* Fixed width for the rectangle */
+  height: 200px; /* Fixed height for the rectangle */
+  border: 1px solid black; /* Border for the rectangle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white; /* Default text color, may need adjustment based on grayValue */
+  text-shadow: 1px 1px 1px black; /* Make text more readable */
+}
+
+input[type="range"] {
+  width: 300px; /* Set fixed width for the range input */
+  margin-bottom: 10px; /* Ensure separation from the rectangle below */
+}

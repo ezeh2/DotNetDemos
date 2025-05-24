@@ -1,0 +1,10 @@
+<input type="range" min="0" max="255" [(ngModel)]="grayValue">
+
+<div class="progress-bar-container">
+  <div
+    class="progress-bar"
+    [style.background-color]="'rgb(' + grayValue + ',' + grayValue + ',' + grayValue + ')'"
+  >
+    {{ grayValue }}
+  </div>
+</div>
