@@ -5,6 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WpfFileExplorer"
         mc:Ignorable="d"
+        FontSize="14"
         Title="WPF File Explorer" Height="600" Width="800">
     <Window.Resources>
         <HierarchicalDataTemplate DataType="{x:Type local:DirectoryItemViewModel}" ItemsSource="{Binding Children}">
