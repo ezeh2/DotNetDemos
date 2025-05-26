@@ -25,7 +25,8 @@ namespace WpfFileExplorer
                 _fullPath = value;
                 OnPropertyChanged();
                 Name = string.IsNullOrEmpty(_fullPath) ? string.Empty : Path.GetFileName(_fullPath);
-                if (string.IsNullOrEmpty(Name) && !string.IsNullOrEmpty(_fullPath)) // For drives like C:                {
+                if (string.IsNullOrEmpty(Name) && !string.IsNullOrEmpty(_fullPath)) // For drives like C:
+                {
                     Name = _fullPath;
                 }
             }
